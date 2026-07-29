@@ -1,0 +1,13 @@
+<svg width="371" height="371" viewBox="0 0 371 371" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title">
+  <title id="title">Gerardus Kanters monogram</title>
+  <defs>
+    <linearGradient id="background" x1="56" y1="42" x2="318" y2="329" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#2563EB"/>
+    </linearGradient>
+  </defs>
+  <circle cx="185.5" cy="185.5" r="185.5" fill="url(#background)"/>
+  <circle cx="185.5" cy="185.5" r="159.5" stroke="white" stroke-opacity=".18" stroke-width="4"/>
+  <text x="185.5" y="224" fill="white" font-family="Arial, Helvetica, sans-serif" font-size="116" font-weight="800" letter-spacing="-9" text-anchor="middle">GK</text>
+  <circle cx="286" cy="91" r="18" fill="#F8FAFC"/>
+</svg>
